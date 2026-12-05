@@ -1,0 +1,13 @@
+Template: NONE
+WaveSpeed: 0.5081117
+WaveLength: 0.9959442
+WaveAmplitude: 0.02963442
+SecondWaveLength: 0.1666667
+SecondWaveAmplitude: 0
+Clouds: 0
+Grime: 0.2826087
+Palette: 34
+EffectColorA: 16
+EffectColorB: 6
+Effects: DirtyWater-0.5434783-20-20, LightRain-0.07608695-4-92, MurkyWater-0.5543478-253-99, 
+FadePalette: 9, 0.5652174, 0.5652174
